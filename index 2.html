@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vérification de Température</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h2>🌡️ VERIFICATION DE TEMPERATURE</h2>
+
+    <form onsubmit="verifierTemperature(event)">
+      <label for="temperature">Température (°C) :</label>
+      <input type="number" id="temperature" required>
+      <button type="submit">Vérifier</button>
+    </form>
+
+    <div class="resultat" id="resultat"></div>
+
+    <div class="historique">
+      <h3>📋 Historique des vérifications 'MAX = 10'</h3>
+      <ul id="listeHistorique"></ul>
+      <button class="btn-effacer" onclick="effacerHistorique()">Effacer l'historique</button>
+          
+    </div>
+  </div>
+
+  <script src="main.js.js"></script>
+</body>
+</html>

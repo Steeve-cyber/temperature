@@ -1,0 +1,156 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(to right, #fe65c8, #acb6e5);
+  padding: 50px 20px;
+  text-align: center;
+  min-height: 100vh;
+}
+
+.container {
+  max-width: 725px;
+  margin: 0 auto;
+  box-shadow: 0 0 15px rgb(255, 255, 226);
+}
+
+h2 {
+  color: #242ee8;
+  margin-bottom: 30px;
+  text-shadow: 3px 5px 4px rgba(231, 239, 232, 0.96);
+}
+
+form {
+  background-color: #bc0895;
+  padding: 30px;
+  border-radius: 30px;
+  box-shadow: 0 0 20px rgb(255, 165, 0);
+  margin-bottom: 30px;
+}
+
+form label {
+  display: block;
+  margin-bottom: 10px;
+  font-weight: bold;
+  color: #8f2525;
+}
+
+input[type="number"] {
+  padding: 10px;
+  font-size: 16px;
+  border: 2px solid #ff5555;
+  border-radius: 10px;
+  width: 100px;
+  margin-bottom: 20px;
+  transition: border-color 0.3s;
+}
+
+input[type="number"]:focus {
+  outline: none;
+  border-color: #3498db;
+}
+
+button[type="submit"] {
+  padding: 12px 30px;
+  background-color: #3498db;
+  color: #ffffff;
+  border: none;
+  border-radius: 10px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.5s;
+}
+
+button[type="submit"]:hover {
+  background-color: #2980b9;
+}
+
+button[type="submit"]:active {
+  transform: scale(0.98);
+}
+
+.resultat {
+  background-color: #fffffff5;
+  padding: 20px;
+  border-radius: 15px;
+  margin-bottom: 30px;
+  font-size: 18px;
+  font-weight: bold;
+  color: #1a1a1a;
+  min-height: 30px;
+  box-shadow: 0 0 15px rgba(128, 2, 2, 0.15);
+}
+
+.historique {
+  background-color: #2c3e50;
+  color: #e6d514;
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.3);
+}
+
+.historique h3 {
+  margin-bottom: 20px;
+  font-size: 20px;
+  font-style: italic;
+}
+
+#listeHistorique {
+  list-style: none;
+  margin-bottom: 20px;
+  text-align: left;
+  background-color: rgba(249, 248, 252, 0.375);
+  padding: 15px;
+  border-radius: 10px;
+  max-height: 250px;
+  overflow-y: scroll;
+}
+
+#listeHistorique li {
+  padding: 8px 0;
+  border-bottom: 5px solid rgba(255, 255, 255, 0.2);
+  color: #3a2dd2;
+}
+
+#listeHistorique li:last-child {
+  border-bottom: 5px solid #bc0895;
+}
+
+#listeHistorique li:empty + li,
+#listeHistorique:empty {
+  padding: 20px;
+  text-align: center;
+  color: #95a5a6;
+  border: 1px solid #3498db;
+}
+
+.btn-effacer {
+  padding: 10px 25px;
+  background-color: #e74c3c;
+  color: #fff;
+  border: none;
+  border-radius: 10px;
+  font-size: 14px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.btn-effacer:hover {
+  background-color: #c61906;
+}
+
+.btn-effacer:active {
+  transform: scale(0.98);
+  cursor: cell;
+}
+
+.message-vide {
+  color: white;
+  font-style: normal;
+}
